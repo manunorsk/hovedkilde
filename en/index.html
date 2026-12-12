@@ -797,6 +797,7 @@ footer{padding:72px 24px 0}
         var r = await fetch(skjema.action, { method:'POST', body:new FormData(skjema), headers:{'Accept':'application/json'} });
         if (!r.ok) throw new Error('bad');
         skjema.innerHTML = `<p class="contact-intro" style="margin-bottom:0">Thank you. Your request has been received. We will reply within two business days.</p>`;
+        if (window.va) window.va('event', { name: 'Kontaktskjema sendt', data: { side: document.documentElement.lang } });
       } catch (err) {
         if (btn) { btn.disabled = false; btn.textContent = orig; }
         var p = document.createElement('p');
@@ -810,5 +811,7 @@ footer{padding:72px 24px 0}
 })();
 </script>
 
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
