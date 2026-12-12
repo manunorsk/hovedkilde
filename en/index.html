@@ -250,10 +250,11 @@ body.loaded .hero-link{opacity:1;transform:none;transition-delay:.85s}
   letter-spacing:0.22em;
   text-transform:uppercase;
   color:var(--ink-soft);
-  opacity:0;
-  transition:opacity 1.2s ease;
+  opacity:.75;
+  clip-path:inset(100% 0 0 0);
+  transition:clip-path 1.2s ease;
 }
-body.loaded .hero-foot{opacity:.5;transition-delay:1.6s}
+body.loaded .hero-foot{clip-path:inset(0);transition-delay:1.6s}
 
 /* ---------- sections ---------- */
 main{display:block}
@@ -578,7 +579,7 @@ footer{padding:72px 24px 0}
 
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .reveal,.h-line > span,.hero-link,.hero-foot{opacity:1!important;transform:none!important;transition:none!important}
+  .reveal,.h-line > span,.hero-link,.hero-foot{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
   .cited::after{transform:scaleX(1)!important;transition:none!important}
   header{transition:none}
 }
