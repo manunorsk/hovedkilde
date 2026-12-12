@@ -2,7 +2,7 @@
 
 > Hovedkilde tilbyr rådgivning i generativ motoroptimalisering (GEO) for større norske virksomheter, fra Oslo. Vi måler og dokumenterer hvor ofte en virksomhet siteres i AI-genererte svar — på tvers av ChatGPT, Gemini, Claude, Perplexity og Copilot.
 
-Sist oppdatert: 18. oktober 2026
+Sist oppdatert: 12. desember 2026
 
 ## Om Hovedkilde
 
@@ -17,6 +17,7 @@ Hovedkilde er søstermerket til Sitera (https://sitera.no) og retter seg mot st�
 - Dokumentasjon: ny måling og rapportering på ledelsesnivå — frekvens, sammenhenger og utvikling over tid, kvartalsvis.
 
 Et engasjement begynner med en kartlegging og videreføres som et tolvmåneders program med kvartalsvis dokumentasjon.
+- Metoden brukes også i Siteras offentlige GEO-barometre: [sitera.no/geo-barometer](https://sitera.no/geo-barometer)
 
 ## Hvem vi arbeider med
 
